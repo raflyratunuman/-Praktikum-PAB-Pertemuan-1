@@ -1,0 +1,1 @@
+struktur aplikasi ini yaitu, terdapat splashscreen sebelum melakukan login, lalu akan menuju ke halaman login setelah user menekan tombol login lalu akan terdapat splashscreen berhasil login, setelah itu user akan menuju ke halaman homepage dimana terdapat card film, dan list director. saat user menekan card tersebut akan muncul detail film dan terdapat film terkait.
